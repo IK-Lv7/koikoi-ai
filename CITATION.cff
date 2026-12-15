@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "koikoi-ai: A Hanafuda Koi-Koi Environment and Opponent Models for Game-AI Research"
+authors:
+  - name: "IK-Lv7"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/IK-Lv7/koikoi-ai"
+keywords:
+  - hanafuda
+  - koi-koi
+  - reinforcement learning
+  - imperfect information games

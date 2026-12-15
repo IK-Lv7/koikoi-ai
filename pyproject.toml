@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "koikoi-ai"
+version = "1.0.0"
+description = "Hanafuda Koi-Koi environment for game-AI and multi-agent RL research"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "IK-Lv7" }]
+keywords = ["hanafuda", "koikoi", "reinforcement-learning", "imperfect-information", "game-ai"]
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Homepage = "https://github.com/IK-Lv7/koikoi-ai"
+Models = "https://huggingface.co/IKLv7/koikoi-ai"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+train = ["torch>=2.1"]
+
+[project.scripts]
+koikoi-play = "koikoi_ai.cli:main"
+koikoi-arena = "koikoi_ai.arena:main"
+
+[tool.setuptools.packages.find]
+include = ["koikoi_ai*"]
+
+[tool.setuptools.package-data]
+koikoi_ai = ["models/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
